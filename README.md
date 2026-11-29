@@ -1,5 +1,5 @@
 # Olist E-commerce Performance Analysis
-SQL (PostgreSQL) + Power BI. Status: SQL analysis complete (7 queries); Power BI dashboard next.
+SQL (PostgreSQL) + Power BI. Status: SQL analysis complete (7 queries); Power BI dashboard .
 
 ## Business problem
 An online marketplace wants to know where revenue comes from, why some customers leave poor reviews, and which sellers or regions need attention.
